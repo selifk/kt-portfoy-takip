@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuveyt Türk Portföy — Risk & Getiri Matrisi</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body { background-color: #F8F9F7; color: #1F2937; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+
+  <script type="text/babel">
+    const { useState, useEffect, useMemo } = React;
+
+    const CATEGORY_STYLES = {
+      "Katılım": { bg: "#E6F4EA", text: "#137333", border: "#CEEAD6" },
+      "Kıymetli maden": { bg: "#FEF7E0", text: "#B06000", border: "#FEEFC3" },
+      "Kira sertifikası": { bg: "#F1F3F4", text: "#3C4043", border: "#DADCE0" },
+      "Para piyasası": { bg: "#F3E8FD", text: "#7627BB", border: "#E9D2FD" },
+      "Hisse senedi": { bg: "#E8F0FE", text: "#1967D2", border: "#D2E3FC" }
+    };
+
+    function Sparkline({ data, isPositive, height = 70 }) {
+      if (!data || data.length < 2) return null;
+      const min = Math.min(...data);
+      const max = Math.max(...data);
+      const range = max - min || 1;
+      const width = 280;
+      const pad = 6;
+      const points = data.map((val, idx) => {
+        const x = pad + (idx / (data.length - 1)) * (width - pad * 2);
+        const y = height - pad - ((val - min) / range) * (height - pad * 2);
+        return `${x},${y}`;
+      }).join(" ");
+      const areaPoints = `${pad},${height - pad} ${points} ${width - pad},${height - pad}`;
+      const color = isPositive ? "#1E8E3E" : "#D93025";
+      const gradId = `grad-${isPositive ? "pos" : "neg"}-${Math.random().toString(36).slice(2, 7)}`;
+
+      return (
+        <svg viewBox={`0 0 ${width} ${height}`} className="w-full overflow-visible" style={{ height }}>
+          <defs>
+            <linearGradient id={gradId} x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stopColor={color} stopOpacity="0.22" />
+              <stop offset="100%" stopColor={color} stopOpacity="0.01" />
+            </linearGradient>
+          </defs>
+          <polygon points={areaPoints} fill={`url(#${gradId})`} />
+          <polyline fill="none" stroke={color} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" points={points} />
+        </svg>
+      );
+    }
+
+    function App() {
+      const [data, setData] = useState(null);
+      const [period, setPeriod] = useState("1M");
+      const [selectedCodes, setSelectedCodes] = useState(["KLU", "KUA", "KZL"]);
+      const [hoveredFund, setHoveredFund] = useState(null);
+
+      useEffect(() => {
+        fetch("./fon-verileri.json?t=" + Date.now())
+          .then((res) => res.json())
+          .then((json) => setData(json))
+          .catch((err) => console.error("Veri okunamadı:", err));
+      }, []);
+
+      const funds = data?.funds || [];
+
+      const efficientCodes = useMemo(() => {
+        const bestByRisk = {};
+        funds.forEach((f) => {
+          const ret = f.returns[period] ?? 0;
+          if (bestByRisk[f.risk] === undefined || ret > bestByRisk[f.risk]) {
+            bestByRisk[f.risk] = ret;
+          }
+        });
+        const set = new Set();
+        funds.forEach((f) => {
+          const ret = f.returns[period] ?? 0;
+          if (ret === bestByRisk[f.risk] && ret > 0) set.add(f.code);
+        });
+        return set;
+      }, [funds, period]);
+
+      const positionedFunds = useMemo(() => {
+        if (!funds.length) return [];
+        const returns = funds.map((f) => f.returns[period] ?? 0);
+        const maxRet = Math.max(4, ...returns) + 1.5;
+        const minRet = Math.min(-4, ...returns) - 1.5;
+
+        const raw = funds.map((f) => {
+          const ret = f.returns[period] ?? 0;
+          const xPct = ((f.risk - 0.5) / 7) * 100;
+          const yPct = ((maxRet - ret) / (maxRet - minRet)) * 100;
+          return { ...f, ret, xPct, yPct, displayX: xPct, displayY: yPct };
+        });
+
+        for (let iter = 0; iter < 60; iter++) {
+          for (let i = 0; i < raw.length; i++) {
+            for (let j = i + 1; j < raw.length; j++) {
+              const dx = raw[i].displayX - raw[j].displayX;
+              const dy = raw[i].displayY - raw[j].displayY;
+              if (Math.abs(dx) < 8.5 && Math.abs(dy) < 6.8) {
+                const pushY = (6.8 - Math.abs(dy)) * 0.35;
+                const pushX = (8.5 - Math.abs(dx)) * 0.25;
+                raw[i].displayY += dy >= 0 ? pushY : -pushY;
+                raw[j].displayY -= dy >= 0 ? pushY : -pushY;
+                raw[i].displayX += dx >= 0 ? pushX : -pushX;
+                raw[j].displayX -= dx >= 0 ? pushX : -pushX;
+              }
+            }
+          }
+        }
+
+        const zeroLinePct = ((maxRet - 0) / (maxRet - minRet)) * 100;
+        const risk4LinePct = ((4 - 0.5) / 7) * 100;
+        return { items: raw, zeroLinePct, risk4LinePct, maxRet, minRet };
+      }, [funds, period]);
+
+      const toggleCompare = (code) => {
+        setSelectedCodes((prev) => {
+          if (prev.includes(code)) return prev.filter((c) => c !== code);
+          if (prev.length >= 3) return [...prev.slice(1), code];
+          return [...prev, code];
+        });
+      };
+
+      const formatPct = (val) => {
+        const sign = val > 0 ? "+" : "";
+        return `${sign}%${val.toFixed(2).replace(".", ",")}`;
+      };
+
+      if (!data) {
+        return <div className="min-h-screen flex items-center justify-center text-gray-500 font-medium">Kuveyt Türk Portföy verileri yükleniyor...</div>;
+      }
+
+      const comparedFunds = selectedCodes.map((c) => funds.find((f) => f.code === c)).filter(Boolean);
+
+      return (
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 py-5 space-y-6">
+          {/* Üst Bar */}
+          <header className="bg-white rounded-2xl border border-gray-200/80 p-4 sm:p-5 shadow-sm flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+            <div>
+              <div className="flex items-center gap-2.5">
+                <span className="w-3 h-3 rounded-full bg-[#00664F]"></span>
+                <h1 className="text-lg sm:text-xl font-bold text-gray-900">Kuveyt Türk Portföy — Risk & Getiri Matrisi</h1>
+              </div>
+              <p className="text-xs sm:text-sm text-gray-500 mt-1">
+                Otomatik Senkronize Takip Ekranı • Son Güncelleme: <span className="font-semibold text-gray-700">{data.lastUpdated}</span>
+              </p>
+              {/* Kategori Renk Lejantı */}
+              <div className="flex flex-wrap items-center gap-2 mt-3">
+                {Object.entries(CATEGORY_STYLES).map(([cat, st]) => (
+                  <span key={cat} style={{ backgroundColor: st.bg, color: st.text, borderColor: st.border }} className="text-xs font-semibold px-2.5 py-0.5 rounded-md border">
+                    {cat}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Zaman Dilimi Seçici */}
+            <div className="flex items-center bg-gray-100 p-1 rounded-xl self-start lg:self-center">
+              {[
+                { key: "1M", label: "1 Aylık" },
+                { key: "3M", label: "3 Aylık" },
+                { key: "1Y", label: "1 Yıllık" }
+              ].map((tab) => (
+                <button
+                  key={tab.key}
+                  onClick={() => setPeriod(tab.key)}
+                  className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all ${
+                    period === tab.key ? "bg-[#00664F] text-white shadow-sm" : "text-gray-600 hover:text-gray-900"
+                  }`}
+                >
+                  {tab.label}
+                </button>
+              ))}
+            </div>
+          </header>
+
+          {/* 4 Bölgeli (+) Risk - Getiri Matrisi */}
+          <section className="bg-white rounded-2xl border border-gray-200/80 p-3 sm:p-6 shadow-sm">
+            <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+              <span className="text-xs sm:text-sm font-semibold text-gray-600">
+                22 Fonun Tamamı • Kıyaslamaya eklemek/çıkarmak için rozetlere dokunun (Maks. 3 fon)
+              </span>
+              <span className="text-xs text-[#00664F] font-semibold bg-[#E6F4EA] px-2.5 py-1 rounded-md">
+                Yeşil Dış Çerçeve: Risk Seviyesinde En Yüksek Getiri (Etkin Sınır)
+              </span>
+            </div>
+
+            <div className="relative w-full h-[540px] sm:h-[620px] bg-[#FAFAF8] rounded-xl border border-gray-200 overflow-hidden select-none">
+              {/* + Şeklinde Eksen Çizgileri */}
+              <div
+                style={{ top: `${positionedFunds.zeroLinePct}%` }}
+                className="absolute left-0 right-0 border-t-2 border-dashed border-gray-400/80 z-0"
+              >
+                <span className="absolute right-2 -top-5 text-[11px] font-bold text-gray-600 bg-white/90 px-1.5 rounded">
+                  %0 Başabaş Çizgisi
+                </span>
+              </div>
+
+              <div
+                style={{ left: `${positionedFunds.risk4LinePct}%` }}
+                className="absolute top-0 bottom-0 border-l-2 border-dashed border-gray-400/80 z-0"
+              >
+                <span className="absolute top-2 left-2 text-[11px] font-bold text-gray-600 bg-white/90 px-1.5 rounded">
+                  Risk 4/7 Eşiği
+                </span>
+              </div>
+
+              {/* 4 Bölge Arka Plan Etiketleri */}
+              <div className="absolute top-3 left-3 text-xs sm:text-sm font-bold text-emerald-800/35 pointer-events-none">
+                DÜŞÜK RİSK & YÜKSEK GETİRİ (KÂR)
+              </div>
+              <div className="absolute top-3 right-3 text-xs sm:text-sm font-bold text-emerald-800/35 pointer-events-none text-right">
+                YÜKSEK RİSK & YÜKSEK GETİRİ (KÂR)
+              </div>
+              <div className="absolute bottom-7 left-3 text-xs sm:text-sm font-bold text-rose-800/35 pointer-events-none">
+                DÜŞÜK RİSK & ZARAR
+              </div>
+              <div className="absolute bottom-7 right-3 text-xs sm:text-sm font-bold text-rose-800/35 pointer-events-none text-right">
+                YÜKSEK RİSK & ZARAR
+              </div>
+
+              {/* Alt Risk Skalası (1/7 - 7/7) */}
+              <div className="absolute bottom-1 left-0 right-0 flex justify-around text-[11px] font-bold text-gray-500 border-t border-gray-200 pt-1 bg-white/80">
+                {[1, 2, 3, 4, 5, 6, 7].map((r) => (
+                  <span key={r}>Risk {r}/7</span>
+                ))}
+              </div>
+
+              {/* Bağlantı Çizgileri ve Rozetler */}
+              <svg className="absolute inset-0 w-full h-full pointer-events-none z-10">
+                {positionedFunds.items?.map((f) => (
+                  <g key={`line-${f.code}`}>
+                    <line
+                      x1={`${f.xPct}%`}
+                      y1={`${f.yPct}%`}
+                      x2={`${Math.min(93, Math.max(7, f.displayX))}%`}
+                      y2={`${Math.min(90, Math.max(7, f.displayY))}%`}
+                      stroke="#9CA3AF"
+                      strokeWidth="1"
+                      strokeDasharray="2,2"
+                    />
+                    <circle cx={`${f.xPct}%`} cy={`${f.yPct}%`} r="2.5" fill="#6B7280" />
+                  </g>
+                ))}
+              </svg>
+
+              {positionedFunds.items?.map((f) => {
+                const st = CATEGORY_STYLES[f.category] || CATEGORY_STYLES["Katılım"];
+                const isSelected = selectedCodes.includes(f.code);
+                const isEfficient = efficientCodes.has(f.code);
+                const up = f.price >= (f.prevPrice ?? f.price);
+                const leftPos = Math.min(93, Math.max(7, f.displayX));
+                const topPos = Math.min(90, Math.max(7, f.displayY));
+
+                return (
+                  <button
+                    key={f.code}
+                    onClick={() => toggleCompare(f.code)}
+                    onMouseEnter={() => setHoveredFund(f)}
+                    onMouseLeave={() => setHoveredFund(null)}
+                    style={{
+                      left: `${leftPos}%`,
+                      top: `${topPos}%`,
+                      backgroundColor: st.bg,
+                      color: st.text,
+                      borderColor: isSelected ? "#00664F" : st.border
+                    }}
+                    className={`absolute -translate-x-1/2 -translate-y-1/2 z-20 px-2.5 py-1 rounded-lg border-2 shadow-sm transition-transform hover:scale-110 hover:z-30 flex flex-col items-center leading-tight ${
+                      isEfficient ? "ring-2 ring-emerald-500 ring-offset-1" : ""
+                    } ${isSelected ? "ring-2 ring-[#00664F]" : ""}`}
+                  >
+                    <span className="text-xs sm:text-sm font-extrabold flex items-center gap-0.5">
+                      {f.code}
+                      <span className={`text-[10px] ${up ? "text-emerald-700" : "text-rose-600"}`}>
+                        {up ? "▲" : "▼"}
+                      </span>
+                    </span>
+                    <span className={`text-[10px] sm:text-[11px] font-bold px-1 rounded bg-white/85 mt-0.5 ${f.ret >= 0 ? "text-emerald-700" : "text-rose-600"}`}>
+                      {formatPct(f.ret)}
+                    </span>
+                  </button>
+                );
+              })}
+
+              {/* Hover Önizleme Kartı */}
+              {hoveredFund && (
+                <div className="hidden sm:block absolute top-4 right-4 z-40 w-72 bg-white/95 backdrop-blur border border-gray-200 rounded-xl p-3.5 shadow-xl pointer-events-none">
+                  <div className="flex items-center justify-between">
+                    <span className="font-extrabold text-sm text-gray-900">{hoveredFund.code} • Risk {hoveredFund.risk}/7</span>
+                    <span className={`text-xs font-bold ${hoveredFund.ret >= 0 ? "text-emerald-700" : "text-rose-600"}`}>
+                      {formatPct(hoveredFund.ret)}
+                    </span>
+                  </div>
+                  <p className="text-xs text-gray-600 font-medium mt-1 line-clamp-2">{hoveredFund.name}</p>
+                  <div className="my-2">
+                    <Sparkline data={hoveredFund.history} isPositive={hoveredFund.ret >= 0} height={48} />
+                  </div>
+                  <div className="flex justify-between text-xs pt-1 border-t border-gray-100">
+                    <span className="text-gray-500">Pay Fiyatı:</span>
+                    <span className="font-bold text-gray-900">{hoveredFund.price.toFixed(6).replace(".", ",")} ₺</span>
+                  </div>
+                </div>
+              )}
+            </div>
+          </section>
+
+          {/* Alt Bölüm: Yan Yana Maksimum 3 Fon Kıyaslama Alanı */}
+          <section className="space-y-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-base sm:text-lg font-bold text-gray-900">
+                Seçili Fon Detayı ve Kıyaslama ({comparedFunds.length}/3 Fon)
+              </h2>
+              <span className="text-xs text-gray-500">Matristeki herhangi bir fona dokunarak değiştirebilirsiniz</span>
+            </div>
+
+            {comparedFunds.length === 0 ? (
+              <div className="bg-white rounded-2xl border border-dashed border-gray-300 p-8 text-center text-sm text-gray-500">
+                Kıyaslamak için yukarıdaki matristen en fazla 3 fon seçin.
+              </div>
+            ) : (
+              <div className={`grid grid-cols-1 ${comparedFunds.length === 2 ? "md:grid-cols-2" : comparedFunds.length >= 3 ? "md:grid-cols-3" : ""} gap-4`}>
+                {comparedFunds.map((f) => {
+                  const st = CATEGORY_STYLES[f.category] || CATEGORY_STYLES["Katılım"];
+                  const ret = f.returns[period] ?? 0;
+                  const isPos = ret >= 0;
+
+                  return (
+                    <div key={f.code} className="bg-white rounded-2xl border border-gray-200 p-5 shadow-sm flex flex-col justify-between space-y-4">
+                      <div>
+                        <div className="flex items-center justify-between gap-2">
+                          <div className="flex items-center gap-2">
+                            <span style={{ backgroundColor: st.bg, color: st.text, borderColor: st.border }} className="text-xs font-extrabold px-2.5 py-1 rounded-md border">
+                              {f.code}
+                            </span>
+                            <span className="text-xs font-medium text-gray-500">{f.category}</span>
+                          </div>
+                          <button
+                            onClick={() => toggleCompare(f.code)}
+                            className="text-xs font-semibold text-gray-400 hover:text-rose-600 px-2 py-1 rounded-lg hover:bg-rose-50"
+                          >
+                            Kaldır ✕
+                          </button>
+                        </div>
+
+                        <h3 className="text-sm sm:text-base font-bold text-gray-900 mt-3 leading-snug">{f.name}</h3>
+                        <p className="text-xs text-gray-600 mt-2 leading-relaxed">{f.desc}</p>
+                      </div>
+
+                      <div className="pt-2">
+                        <Sparkline data={f.history} isPositive={isPos} height={85} />
+                      </div>
+
+                      <div className="grid grid-cols-3 gap-2 pt-3 border-t border-gray-100 text-xs">
+                        <div>
+                          <span className="text-gray-400 block">Pay Fiyatı</span>
+                          <span className="font-bold text-gray-900 text-sm">{f.price.toFixed(6).replace(".", ",")} ₺</span>
+                        </div>
+                        <div className="text-center">
+                          <span className="text-gray-400 block">Risk Değeri</span>
+                          <span className="font-bold text-gray-800 text-sm">{f.risk} / 7</span>
+                        </div>
+                        <div className="text-right">
+                          <span className="text-gray-400 block">Dönem Getirisi</span>
+                          <span className={`font-extrabold text-sm ${isPos ? "text-emerald-700" : "text-rose-600"}`}>
+                            {formatPct(ret)}
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+          </section>
+        </div>
+      );
+    }
+
+    ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+  </script>
+</body>
+</html>
