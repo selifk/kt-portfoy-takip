@@ -1,0 +1,36 @@
+name: Kuveyt Turk Otomatik Fon Guncelleme
+
+on:
+  schedule:
+    # Hafta içi her gün Türkiye saati ile 10:30 ve 18:30'da çalışır
+    - cron: '30 7 * * 1-5'
+    - cron: '30 15 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu Cek
+        uses: actions/checkout@v4
+
+      - name: Python Kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Kutuphaneleri Yukle
+        run: pip install beautifulsoup4
+
+      - name: Verileri Guncelle
+        run: python guncelle.py
+
+      - name: Degisiklikleri Kaydet
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add fon-verileri.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Otomatik fon verisi guncellemesi" && git push)
