@@ -2,8 +2,8 @@ name: Kuveyt Turk Otomatik Fon Guncelleme
 
 on:
   schedule:
-    # Hafta içi her gün Türkiye saati ile 10:30 ve 18:30'da çalışır
-    - cron: '30 7 * * 1-5'
+    # Hafta içi her gün Türkiye saati ile sabah 10:00 (07:00 UTC) ve akşam 18:30 (15:30 UTC) çalışır
+    - cron: '0 7 * * 1-5'
     - cron: '30 15 * * 1-5'
   workflow_dispatch:
 
