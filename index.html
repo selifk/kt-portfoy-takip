@@ -423,20 +423,41 @@
       const positionedFunds = useMemo(() => {
         if (!funds.length) return { items: [], zeroLinePct: 50, risk4LinePct: 50 };
         const returns = funds.map((f) => f.returns[period] ?? 0);
-        const maxRet = Math.max(4, ...returns) + 1.8;
-        const minRet = Math.min(-4, ...returns) - 1.8;
+        const maxRet = Math.max(4, ...returns) + 2.2;
+        const minRet = Math.min(-4, ...returns) - 2.2;
+
+        const zeroLinePct = ((maxRet - 0) / (maxRet - minRet)) * 100;
+        const risk4LinePct = ((4 - 0.5) / 7) * 100;
+
+        // Aynı risk sütunundaki fonlara başlangıçta hafif yatay zig-zag vererek dikey yığılmayı önle
+        const byRisk = {};
+        funds.forEach((f) => {
+          byRisk[f.risk] = byRisk[f.risk] || [];
+          byRisk[f.risk].push(f);
+        });
 
         const raw = funds.map((f) => {
           const ret = f.returns[period] ?? 0;
           const xPct = ((f.risk - 0.5) / 7) * 100;
           const yPct = ((maxRet - ret) / (maxRet - minRet)) * 100;
-          return { ...f, ret, xPct, yPct, displayX: xPct, displayY: yPct };
+          const group = byRisk[f.risk] || [f];
+          const idxInGroup = group.findIndex((item) => item.code === f.code);
+          const zigzagOffset = group.length > 2 ? ((idxInGroup % 3) - 1) * 4.5 : 0;
+          return {
+            ...f,
+            ret,
+            xPct,
+            yPct,
+            displayX: Math.min(91, Math.max(9, xPct + zigzagOffset)),
+            displayY: yPct
+          };
         });
 
-        const minW = 12.2;
-        const minH = 8.4;
+        const minW = 11.2;
+        const minH = 7.4;
+        const zoneMargin = 3.8; // %0 çizgisi etrafında güvenli tampon bölge
 
-        for (let iter = 0; iter < 140; iter++) {
+        for (let iter = 0; iter < 160; iter++) {
           for (let i = 0; i < raw.length; i++) {
             for (let j = i + 1; j < raw.length; j++) {
               const dx = raw[i].displayX - raw[j].displayX;
@@ -444,26 +465,32 @@
               if (Math.abs(dx) < minW && Math.abs(dy) < minH) {
                 const overlapX = minW - Math.abs(dx);
                 const overlapY = minH - Math.abs(dy);
-                if (overlapX < overlapY) {
+                if (overlapX * 1.15 < overlapY) {
                   const dirX = dx === 0 ? (i % 2 === 0 ? 1 : -1) : Math.sign(dx);
-                  raw[i].displayX += dirX * overlapX * 0.52;
-                  raw[j].displayX -= dirX * overlapX * 0.52;
+                  raw[i].displayX += dirX * overlapX * 0.55;
+                  raw[j].displayX -= dirX * overlapX * 0.55;
                 } else {
                   const dirY = dy === 0 ? (i % 2 === 0 ? 1 : -1) : Math.sign(dy);
-                  raw[i].displayY += dirY * overlapY * 0.52;
-                  raw[j].displayY -= dirY * overlapY * 0.52;
+                  raw[i].displayY += dirY * overlapY * 0.5;
+                  raw[j].displayY -= dirY * overlapY * 0.5;
                 }
               }
             }
           }
+
+          // BÖLGE KİLİDİ: Kârda olan fonlar %0 çizgisinin üstünde, zarardakiler altında kalmak zorundadır
           for (let i = 0; i < raw.length; i++) {
             raw[i].displayX = Math.min(91, Math.max(9, raw[i].displayX));
-            raw[i].displayY = Math.min(88, Math.max(9, raw[i].displayY));
+            if (raw[i].ret >= 0) {
+              const maxAllowedY = Math.max(9, zeroLinePct - zoneMargin);
+              raw[i].displayY = Math.min(maxAllowedY, Math.max(8, raw[i].displayY));
+            } else {
+              const minAllowedY = Math.min(88, zeroLinePct + zoneMargin);
+              raw[i].displayY = Math.min(89, Math.max(minAllowedY, raw[i].displayY));
+            }
           }
         }
 
-        const zeroLinePct = ((maxRet - 0) / (maxRet - minRet)) * 100;
-        const risk4LinePct = ((4 - 0.5) / 7) * 100;
         return { items: raw, zeroLinePct, risk4LinePct };
       }, [funds, period]);
 
@@ -615,7 +642,7 @@
                 </span>
               </div>
 
-              <div className={`relative w-full h-[560px] sm:h-[640px] rounded-2xl border overflow-hidden select-none ${
+              <div className={`relative w-full h-[580px] sm:h-[660px] rounded-2xl border overflow-hidden select-none ${
                 darkMode ? "bg-[#0B1221] border-slate-800" : "bg-[#FAFBF9] border-gray-200"
               }`}>
                 <div
@@ -893,7 +920,7 @@
                         </div>
 
                         <div className="pt-1">
-                          <Sparkline data={f.history} isPositive={isPos} height={75} />
+                          <Sparkline data={buildPeriodSeries(f, overlayPeriod)} isPositive={isPos} height={75} />
                         </div>
 
                         <div className={`grid grid-cols-3 gap-2 pt-3 border-t text-xs ${darkMode ? "border-slate-800" : "border-gray-100"}`}>
