@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "09.12.2026 (Sabah)",
+  "lastUpdated": "10.12.2026 (Sabah)",
   "funds": [
     {
       "code": "KLU",
       "name": "Kuveyt Türk Portföy Para Piyasası Katılım (TL) Fonu",
       "category": "Para piyasası",
       "risk": 1,
-      "price": 5.370981,
+      "price": 5.376218,
       "prevPrice": 5.370981,
       "returns": {
-        "1M": 3.05,
+        "1M": 2.86,
         "3M": 9.01,
         "1Y": 43.64
       },
@@ -31,7 +31,8 @@
         5.365766,
         5.365766,
         5.370981,
-        5.370981
+        5.370981,
+        5.376218
       ]
     },
     {
@@ -39,12 +40,12 @@
       "name": "Kuveyt Türk Portföy Kısa Vadeli Kira Sertifikaları Katılım (TL) Fonu",
       "category": "Kira sertifikası",
       "risk": 1,
-      "price": 8.519987,
+      "price": 8.528039,
       "prevPrice": 8.519987,
       "returns": {
-        "1M": 3.0,
+        "1M": 2.81,
         "3M": 8.83,
-        "1Y": 41.61
+        "1Y": 41.6
       },
       "fee": "%1,25",
       "tax": "%10 Stopaj",
@@ -64,7 +65,8 @@
         8.512029,
         8.512029,
         8.519987,
-        8.519987
+        8.519987,
+        8.528039
       ]
     },
     {
@@ -72,12 +74,12 @@
       "name": "Kuveyt Türk Portföy Birinci Özel Sektör Kira Sertifikaları Katılım Fonu",
       "category": "Kira sertifikası",
       "risk": 2,
-      "price": 2.207752,
+      "price": 2.213063,
       "prevPrice": 2.207752,
       "returns": {
-        "1M": -5.43,
-        "3M": -8.39,
-        "1Y": 2.43
+        "1M": -4.58,
+        "3M": -8.32,
+        "1Y": 3.11
       },
       "fee": "%1,45",
       "tax": "%10 Stopaj",
@@ -97,7 +99,8 @@
         2.146629,
         2.146629,
         2.207752,
-        2.207752
+        2.207752,
+        2.213063
       ]
     },
     {
@@ -105,12 +108,12 @@
       "name": "Kuveyt Türk Portföy Kira Sertifikaları Katılım (TL) Fonu",
       "category": "Kira sertifikası",
       "risk": 2,
-      "price": 8.60833,
+      "price": 8.615567,
       "prevPrice": 8.60833,
       "returns": {
-        "1M": 2.78,
-        "3M": 5.13,
-        "1Y": 32.77
+        "1M": 2.6,
+        "3M": 5.31,
+        "1Y": 32.74
       },
       "fee": "%1,35",
       "tax": "%10 Stopaj",
@@ -130,7 +133,8 @@
         8.601076,
         8.601076,
         8.60833,
-        8.60833
+        8.60833,
+        8.615567
       ]
     },
     {
@@ -138,12 +142,12 @@
       "name": "Kuveyt Türk Portföy Temkinli Katılım Fonu",
       "category": "Katılım",
       "risk": 2,
-      "price": 1.714325,
+      "price": 1.714211,
       "prevPrice": 1.714325,
       "returns": {
-        "1M": 2.46,
-        "3M": 5.36,
-        "1Y": 37.69
+        "1M": 2.27,
+        "3M": 5.2,
+        "1Y": 37.58
       },
       "fee": "%1,50",
       "tax": "%10 Stopaj",
@@ -163,7 +167,8 @@
         1.712341,
         1.712341,
         1.714325,
-        1.714325
+        1.714325,
+        1.714211
       ]
     },
     {
@@ -171,12 +176,12 @@
       "name": "Kuveyt Türk Portföy Dinamik Katılım Fonu",
       "category": "Katılım",
       "risk": 3,
-      "price": 1.637092,
+      "price": 1.635515,
       "prevPrice": 1.637092,
       "returns": {
-        "1M": -1.38,
-        "3M": -7.76,
-        "1Y": 37.9
+        "1M": -2.31,
+        "3M": -8.05,
+        "1Y": 36.57
       },
       "fee": "%1,85",
       "tax": "%10 Stopaj",
@@ -196,7 +201,8 @@
         1.647619,
         1.647619,
         1.637092,
-        1.637092
+        1.637092,
+        1.635515
       ]
     },
     {
@@ -204,12 +210,12 @@
       "name": "Kuveyt Türk Portföy Dengeli Katılım Fonu",
       "category": "Katılım",
       "risk": 3,
-      "price": 1.739957,
+      "price": 1.747671,
       "prevPrice": 1.739957,
       "returns": {
-        "1M": -1.92,
-        "3M": -3.5,
-        "1Y": 40.79
+        "1M": -1.53,
+        "3M": -3.26,
+        "1Y": 40.82
       },
       "fee": "%1,75",
       "tax": "%10 Stopaj",
@@ -229,7 +235,8 @@
         1.761687,
         1.761687,
         1.739957,
-        1.739957
+        1.739957,
+        1.747671
       ]
     },
     {
@@ -237,12 +244,12 @@
       "name": "Kuveyt Türk Portföy Çoklu Varlık Katılım Fonu",
       "category": "Katılım",
       "risk": 3,
-      "price": 5.141057,
+      "price": 5.143372,
       "prevPrice": 5.141057,
       "returns": {
-        "1M": -1.08,
-        "3M": -2.86,
-        "1Y": 36.27
+        "1M": -1.03,
+        "3M": -2.96,
+        "1Y": 35.91
       },
       "fee": "%1,90",
       "tax": "%10 Stopaj",
@@ -262,7 +269,8 @@
         5.160163,
         5.160163,
         5.141057,
-        5.141057
+        5.141057,
+        5.143372
       ]
     },
     {
@@ -270,12 +278,12 @@
       "name": "Kuveyt Türk Portföy Agresif Katılım Fonu",
       "category": "Katılım",
       "risk": 4,
-      "price": 1.256076,
+      "price": 1.259143,
       "prevPrice": 1.256076,
       "returns": {
-        "1M": -4.47,
-        "3M": -12.86,
-        "1Y": 8.15
+        "1M": -4.69,
+        "3M": -13.54,
+        "1Y": 7.59
       },
       "fee": "%2,10",
       "tax": "%10 Stopaj",
@@ -295,7 +303,8 @@
         1.279767,
         1.279767,
         1.256076,
-        1.256076
+        1.256076,
+        1.259143
       ]
     },
     {
@@ -303,12 +312,12 @@
       "name": "Kuveyt Türk Portföy Birinci Katılım Fonu",
       "category": "Katılım",
       "risk": 4,
-      "price": 21.455433,
+      "price": 21.43486,
       "prevPrice": 21.455433,
       "returns": {
-        "1M": -1.4,
-        "3M": -6.33,
-        "1Y": 29.03
+        "1M": -2.3,
+        "3M": -6.79,
+        "1Y": 28.15
       },
       "fee": "%1,80",
       "tax": "%10 Stopaj",
@@ -328,7 +337,8 @@
         21.514432,
         21.514432,
         21.455433,
-        21.455433
+        21.455433,
+        21.43486
       ]
     },
     {
@@ -336,11 +346,11 @@
       "name": "Kuveyt Türk Portföy Üçüncü Katılım Fonu",
       "category": "Katılım",
       "risk": 5,
-      "price": 0.956099,
+      "price": 0.959018,
       "prevPrice": 0.956099,
       "returns": {
-        "1M": -5.74,
-        "3M": -17.6,
+        "1M": -5.26,
+        "3M": -18.3,
         "1Y": 0.0
       },
       "fee": "%2,00",
@@ -361,7 +371,8 @@
         0.982131,
         0.982131,
         0.956099,
-        0.956099
+        0.956099,
+        0.959018
       ]
     },
     {
@@ -369,12 +380,12 @@
       "name": "Kuveyt Türk Portföy Katılım Hisse Senedi Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 17.562822,
+      "price": 17.615771,
       "prevPrice": 17.562822,
       "returns": {
-        "1M": -5.85,
-        "3M": -18.53,
-        "1Y": 23.15
+        "1M": -6.14,
+        "3M": -19.09,
+        "1Y": 22.0
       },
       "fee": "%2,20",
       "tax": "%0 Stopaj (Hisse Yoğun)",
@@ -394,7 +405,8 @@
         17.966211,
         17.966211,
         17.562822,
-        17.562822
+        17.562822,
+        17.615771
       ]
     },
     {
@@ -402,12 +414,12 @@
       "name": "Kuveyt Türk Portföy Kar Payı Ödeyen Katılım Hisse Senedi Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 1.327824,
+      "price": 1.331902,
       "prevPrice": 1.327824,
       "returns": {
-        "1M": -7.47,
-        "3M": -22.31,
-        "1Y": 13.09
+        "1M": -7.5,
+        "3M": -23.08,
+        "1Y": 11.88
       },
       "fee": "%2,15",
       "tax": "%0 Stopaj (Hisse Yoğun)",
@@ -427,7 +439,8 @@
         1.355852,
         1.355852,
         1.327824,
-        1.327824
+        1.327824,
+        1.331902
       ]
     },
     {
@@ -435,7 +448,7 @@
       "name": "Kuveyt Türk Portföy Elektrifikasyon Katılım Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 0.970772,
+      "price": 0.96863,
       "prevPrice": 0.970772,
       "returns": {
         "1M": 0.0,
@@ -460,7 +473,8 @@
         0.986611,
         0.986611,
         0.970772,
-        0.970772
+        0.970772,
+        0.96863
       ]
     },
     {
@@ -468,12 +482,12 @@
       "name": "Kuveyt Türk Portföy İkinci Katılım Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 1.351744,
+      "price": 1.354282,
       "prevPrice": 1.351744,
       "returns": {
-        "1M": -0.63,
-        "3M": -6.56,
-        "1Y": 23.29
+        "1M": 0.8,
+        "3M": -7.34,
+        "1Y": 22.6
       },
       "fee": "%2,05",
       "tax": "%10 Stopaj",
@@ -493,7 +507,8 @@
         1.380992,
         1.380992,
         1.351744,
-        1.351744
+        1.351744,
+        1.354282
       ]
     },
     {
@@ -501,12 +516,12 @@
       "name": "Kuveyt Türk Portföy Sürdürülebilirlik Katılım Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 4.996287,
+      "price": 5.005975,
       "prevPrice": 4.996287,
       "returns": {
-        "1M": -1.63,
-        "3M": -3.31,
-        "1Y": 27.07
+        "1M": -0.26,
+        "3M": -3.61,
+        "1Y": 26.15
       },
       "fee": "%2,15",
       "tax": "%0 Stopaj (Hisse Yoğun)",
@@ -526,7 +541,8 @@
         5.088326,
         5.088326,
         4.996287,
-        4.996287
+        4.996287,
+        5.005975
       ]
     },
     {
@@ -534,12 +550,12 @@
       "name": "Kuveyt Türk Portföy Enerji Katılım Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 1.922294,
+      "price": 1.912458,
       "prevPrice": 1.922294,
       "returns": {
-        "1M": -3.42,
-        "3M": -9.26,
-        "1Y": 37.49
+        "1M": -1.6,
+        "3M": -11.21,
+        "1Y": 37.13
       },
       "fee": "%2,20",
       "tax": "%10 Stopaj",
@@ -559,7 +575,8 @@
         1.939589,
         1.939589,
         1.922294,
-        1.922294
+        1.922294,
+        1.912458
       ]
     },
     {
@@ -567,12 +584,12 @@
       "name": "Kuveyt Türk Portföy Teknoloji Katılım Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 3.157663,
+      "price": 3.164821,
       "prevPrice": 3.157663,
       "returns": {
-        "1M": -7.44,
-        "3M": -20.29,
-        "1Y": 16.63
+        "1M": -7.6,
+        "3M": -20.88,
+        "1Y": 15.35
       },
       "fee": "%2,20",
       "tax": "%0 Stopaj (Hisse Yoğun)",
@@ -592,7 +609,8 @@
         3.222655,
         3.222655,
         3.157663,
-        3.157663
+        3.157663,
+        3.164821
       ]
     },
     {
@@ -600,12 +618,12 @@
       "name": "Kuveyt Türk Portföy Teknoloji Katılım Fon Sepeti Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 2.506689,
+      "price": 2.505188,
       "prevPrice": 2.506689,
       "returns": {
-        "1M": -0.63,
-        "3M": -5.65,
-        "1Y": 44.34
+        "1M": 0.35,
+        "3M": -6.54,
+        "1Y": 42.65
       },
       "fee": "%2,30",
       "tax": "%10 Stopaj",
@@ -625,7 +643,8 @@
         2.560077,
         2.560077,
         2.506689,
-        2.506689
+        2.506689,
+        2.505188
       ]
     },
     {
@@ -633,12 +652,12 @@
       "name": "Kuveyt Türk Portföy Altın Katılım Fonu",
       "category": "Kıymetli maden",
       "risk": 6,
-      "price": 25.957791,
+      "price": 26.052686,
       "prevPrice": 25.957791,
       "returns": {
-        "1M": -5.25,
-        "3M": -8.84,
-        "1Y": 7.22
+        "1M": -5.15,
+        "3M": -8.71,
+        "1Y": 7.98
       },
       "fee": "%1,40",
       "tax": "%10 Stopaj",
@@ -658,7 +677,8 @@
         25.210425,
         25.210425,
         25.957791,
-        25.957791
+        25.957791,
+        26.052686
       ]
     },
     {
@@ -666,12 +686,12 @@
       "name": "Kuveyt Türk Portföy Kıymetli Madenler Katılım Fonu",
       "category": "Kıymetli maden",
       "risk": 6,
-      "price": 10.173618,
+      "price": 10.331553,
       "prevPrice": 10.173618,
       "returns": {
-        "1M": -8.1,
-        "3M": -17.52,
-        "1Y": 2.9
+        "1M": -5.76,
+        "3M": -16.68,
+        "1Y": 4.31
       },
       "fee": "%1,65",
       "tax": "%10 Stopaj",
@@ -691,7 +711,8 @@
         9.886162,
         9.886162,
         10.173618,
-        10.173618
+        10.173618,
+        10.331553
       ]
     },
     {
@@ -699,12 +720,12 @@
       "name": "Kuveyt Türk Portföy Gümüş Katılım Fon Sepeti Fonu",
       "category": "Kıymetli maden",
       "risk": 7,
-      "price": 2.208524,
+      "price": 2.22043,
       "prevPrice": 2.208524,
       "returns": {
-        "1M": -11.57,
-        "3M": -26.88,
-        "1Y": -7.01
+        "1M": -9.72,
+        "3M": -26.75,
+        "1Y": -6.56
       },
       "fee": "%1,85",
       "tax": "%10 Stopaj",
@@ -724,7 +745,8 @@
         2.150215,
         2.150215,
         2.208524,
-        2.208524
+        2.208524,
+        2.22043
       ]
     }
   ]
