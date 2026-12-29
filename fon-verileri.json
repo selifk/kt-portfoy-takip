@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "29.12.2026 (Akşam)",
+  "lastUpdated": "30.12.2026 (Sabah)",
   "funds": [
     {
       "code": "KLU",
@@ -7,7 +7,7 @@
       "category": "Para piyasası",
       "risk": 1,
       "price": 5.481788,
-      "prevPrice": 5.476329,
+      "prevPrice": 5.481788,
       "returns": {
         "1M": 3.14,
         "3M": 9.04,
@@ -18,7 +18,6 @@
       "holdings": "%65 Kısa Vadeli Kira Sertifikası, %30 Katılma Hesabı, %5 Vaad Sözleşmeleri",
       "desc": "Portföyünün tamamı vadesine en fazla 184 gün kalmış likit kira sertifikaları ve katılma hesaplarından oluşur; düşük riskle düzenli günlük getiri hedefler.",
       "history": [
-        5.370981,
         5.376218,
         5.376218,
         5.381286,
@@ -47,6 +46,7 @@
         5.460027,
         5.476329,
         5.476329,
+        5.481788,
         5.481788
       ]
     },
@@ -56,7 +56,7 @@
       "category": "Kira sertifikası",
       "risk": 1,
       "price": 8.689592,
-      "prevPrice": 8.68135,
+      "prevPrice": 8.689592,
       "returns": {
         "1M": 3.04,
         "3M": 8.88,
@@ -67,7 +67,6 @@
       "holdings": "%82 Kamu ve Özel Sektör Kısa Vadeli Kira Sertifikası, %18 Katılma Hesabı",
       "desc": "Ağırlıklı olarak kısa vadeli kamu ve özel sektör kira sertifikalarına yatırım yaparak düşük oynaklıkla istikrarlı getiri amaçlar.",
       "history": [
-        8.519987,
         8.528039,
         8.528039,
         8.535716,
@@ -96,6 +95,7 @@
         8.656723,
         8.68135,
         8.68135,
+        8.689592,
         8.689592
       ]
     },
@@ -105,7 +105,7 @@
       "category": "Kira sertifikası",
       "risk": 2,
       "price": 2.128172,
-      "prevPrice": 2.149548,
+      "prevPrice": 2.128172,
       "returns": {
         "1M": 0.28,
         "3M": -7.62,
@@ -116,7 +116,6 @@
       "holdings": "%85 Özel Sektör Kira Sertifikaları, %15 Katılma Hesabı",
       "desc": "Reel sektör şirketlerinin ihraç ettiği özel sektör kira sertifikalarına yoğunlaşarak mevduat üstü getiri hedefler.",
       "history": [
-        2.207752,
         2.213063,
         2.213063,
         2.208354,
@@ -145,6 +144,7 @@
         2.153773,
         2.149548,
         2.149548,
+        2.128172,
         2.128172
       ]
     },
@@ -154,7 +154,7 @@
       "category": "Kira sertifikası",
       "risk": 2,
       "price": 8.776151,
-      "prevPrice": 8.768319,
+      "prevPrice": 8.776151,
       "returns": {
         "1M": 2.86,
         "3M": 7.76,
@@ -165,7 +165,6 @@
       "holdings": "%80 Kamu ve Özel Sektör Kira Sertifikaları, %20 Katılma Hesabı",
       "desc": "Orta ve uzun vadeli TL cinsi kamu ve özel sektör kira sertifikalarından oluşan dengeli sabit getirili katılım fonudur.",
       "history": [
-        8.60833,
         8.615567,
         8.615567,
         8.622307,
@@ -194,6 +193,7 @@
         8.747473,
         8.768319,
         8.768319,
+        8.776151,
         8.776151
       ]
     },
@@ -203,7 +203,7 @@
       "category": "Katılım",
       "risk": 2,
       "price": 1.746544,
-      "prevPrice": 1.744584,
+      "prevPrice": 1.746544,
       "returns": {
         "1M": 3.0,
         "3M": 6.77,
@@ -214,7 +214,6 @@
       "holdings": "%70 Kira Sertifikası, %15 Katılım Hissesi, %10 Kıymetli Maden, %5 Katılma Hesabı",
       "desc": "Düşük risk profiline uygun olarak ağırlıklı sabit getirili katılım enstrümanları ve sınırlı oranda ortaklık payı içerir.",
       "history": [
-        1.714325,
         1.714211,
         1.714211,
         1.71584,
@@ -243,6 +242,7 @@
         1.738844,
         1.744584,
         1.744584,
+        1.746544,
         1.746544
       ]
     },
@@ -252,7 +252,7 @@
       "category": "Katılım",
       "risk": 3,
       "price": 1.660303,
-      "prevPrice": 1.657538,
+      "prevPrice": 1.660303,
       "returns": {
         "1M": 1.6,
         "3M": -4.08,
@@ -263,7 +263,6 @@
       "holdings": "%45 Kira Sertifikası, %35 BIST Katılım Hisseleri, %15 Altın/Kıymetli Maden, %5 Nakit",
       "desc": "Piyasa koşullarına göre kira sertifikası, kıymetli maden ve katılım hisseleri arasında aktif varlık dağılımı yapar.",
       "history": [
-        1.637092,
         1.635515,
         1.635515,
         1.650662,
@@ -292,6 +291,7 @@
         1.655852,
         1.657538,
         1.657538,
+        1.660303,
         1.660303
       ]
     },
@@ -301,7 +301,7 @@
       "category": "Katılım",
       "risk": 3,
       "price": 1.790925,
-      "prevPrice": 1.79376,
+      "prevPrice": 1.790925,
       "returns": {
         "1M": 4.18,
         "3M": -0.46,
@@ -312,7 +312,6 @@
       "holdings": "%55 Kira Sertifikası, %25 BIST Katılım Hisseleri, %15 Altın, %5 Katılma Hesabı",
       "desc": "Orta risk seviyesinde dengeli getiri sunmak amacıyla sabit getirili enstrümanlar ile büyüme odaklı varlıkları birleştirir.",
       "history": [
-        1.739957,
         1.747671,
         1.747671,
         1.75792,
@@ -341,6 +340,7 @@
         1.785121,
         1.79376,
         1.79376,
+        1.790925,
         1.790925
       ]
     },
@@ -350,7 +350,7 @@
       "category": "Katılım",
       "risk": 3,
       "price": 5.222296,
-      "prevPrice": 5.220577,
+      "prevPrice": 5.222296,
       "returns": {
         "1M": 2.34,
         "3M": -1.18,
@@ -361,7 +361,6 @@
       "holdings": "%40 Kira Sertifikası, %30 Yerli/Yabancı Katılım Payları, %20 Altın, %10 Nakit",
       "desc": "Yerli ve yabancı katılım endeksi araçları, altın ve kira sertifikaları arasında çoklu varlık çeşitlendirmesi uygular.",
       "history": [
-        5.141057,
         5.143372,
         5.143372,
         5.172271,
@@ -390,6 +389,7 @@
         5.211042,
         5.220577,
         5.220577,
+        5.222296,
         5.222296
       ]
     },
@@ -399,7 +399,7 @@
       "category": "Katılım",
       "risk": 4,
       "price": 1.277636,
-      "prevPrice": 1.276706,
+      "prevPrice": 1.277636,
       "returns": {
         "1M": 1.65,
         "3M": -8.42,
@@ -410,7 +410,6 @@
       "holdings": "%65 BIST Katılım Ortaklık Payları, %20 Kira Sertifikası, %10 Kıymetli Maden, %5 Katılma Hesabı",
       "desc": "Yüksek getiri potansiyeli hedefiyle piyasa fırsatlarına göre ortaklık payı ve büyüme varlıklarının ağırlığını aktif artırır.",
       "history": [
-        1.256076,
         1.259143,
         1.259143,
         1.284795,
@@ -439,6 +438,7 @@
         1.277375,
         1.276706,
         1.276706,
+        1.277636,
         1.277636
       ]
     },
@@ -448,7 +448,7 @@
       "category": "Katılım",
       "risk": 4,
       "price": 21.771583,
-      "prevPrice": 21.74987,
+      "prevPrice": 21.771583,
       "returns": {
         "1M": 1.98,
         "3M": -1.57,
@@ -459,7 +459,6 @@
       "holdings": "%50 Kira Sertifikası, %35 Katılım Hissesi, %10 Altın, %5 Katılma Hesabı",
       "desc": "Katılım finans ilkelerine uygun farklı vade ve varlık sınıflarını tek sepette yöneten karma katılım fonudur.",
       "history": [
-        21.455433,
         21.43486,
         21.43486,
         21.561739,
@@ -488,6 +487,7 @@
         21.7152,
         21.74987,
         21.74987,
+        21.771583,
         21.771583
       ]
     },
@@ -497,7 +497,7 @@
       "category": "Katılım",
       "risk": 5,
       "price": 0.987908,
-      "prevPrice": 0.993921,
+      "prevPrice": 0.987908,
       "returns": {
         "1M": 5.77,
         "3M": -12.86,
@@ -508,7 +508,6 @@
       "holdings": "%55 BIST Katılım Hisseleri, %25 Yabancı Katılım ETF, %15 Kira Sertifikası, %5 Nakit",
       "desc": "Orta-yüksek risk profiliyle büyüme odaklı katılım varlıklarına ve dönemsel tematik fırsatlara yatırım yapar.",
       "history": [
-        0.956099,
         0.959018,
         0.959018,
         0.969881,
@@ -537,6 +536,7 @@
         0.992981,
         0.993921,
         0.993921,
+        0.987908,
         0.987908
       ]
     },
@@ -546,7 +546,7 @@
       "category": "Hisse senedi",
       "risk": 6,
       "price": 17.813574,
-      "prevPrice": 17.830329,
+      "prevPrice": 17.813574,
       "returns": {
         "1M": 0.58,
         "3M": -12.25,
@@ -557,7 +557,6 @@
       "holdings": "%92 BIST Katılım Endeksi Ortaklık Payları, %8 Katılma Hesabı / Kira Sertifikası",
       "desc": "Fon toplam değerinin en az %80'i BIST Katılım endekslerinde işlem gören ortaklık paylarından oluşan hisse yoğun fondur.",
       "history": [
-        17.562822,
         17.615771,
         17.615771,
         17.916782,
@@ -586,6 +585,7 @@
         17.817886,
         17.830329,
         17.830329,
+        17.813574,
         17.813574
       ]
     },
@@ -595,7 +595,7 @@
       "category": "Hisse senedi",
       "risk": 6,
       "price": 1.362876,
-      "prevPrice": 1.370958,
+      "prevPrice": 1.362876,
       "returns": {
         "1M": 1.32,
         "3M": -14.08,
@@ -606,7 +606,6 @@
       "holdings": "%90 Temettü Verimi Yüksek BIST Katılım Hisseleri, %10 Kısa Vadeli Kira Sertifikası",
       "desc": "Düzenli temettü (kâr payı) dağıtma geçmişine ve güçlü nakit akışına sahip katılım endeksi şirketlerine yatırım yapar.",
       "history": [
-        1.327824,
         1.331902,
         1.331902,
         1.355238,
@@ -635,6 +634,7 @@
         1.36161,
         1.370958,
         1.370958,
+        1.362876,
         1.362876
       ]
     },
@@ -644,7 +644,7 @@
       "category": "Katılım",
       "risk": 6,
       "price": 1.001598,
-      "prevPrice": 1.004924,
+      "prevPrice": 1.001598,
       "returns": {
         "1M": 8.67,
         "3M": 0.0,
@@ -655,7 +655,6 @@
       "holdings": "%50 Yabancı Elektrikli Araç & Batarya Hisseleri, %35 BIST Teknoloji/Enerji Payları, %15 Kira Sertifikası",
       "desc": "Elektrikli araçlar, batarya teknolojileri ve enerji dönüşümü ekosistemindeki yerli ve küresel şirketlere odaklanır.",
       "history": [
-        0.970772,
         0.96863,
         0.96863,
         0.973312,
@@ -684,6 +683,7 @@
         1.00274,
         1.004924,
         1.004924,
+        1.001598,
         1.001598
       ]
     },
@@ -693,7 +693,7 @@
       "category": "Katılım",
       "risk": 6,
       "price": 1.405929,
-      "prevPrice": 1.411304,
+      "prevPrice": 1.405929,
       "returns": {
         "1M": 9.9,
         "3M": -3.44,
@@ -704,7 +704,6 @@
       "holdings": "%68 BIST Katılım Payları, %22 Kira Sertifikası, %10 Kıymetli Maden",
       "desc": "Yüksek risk toleransına sahip yatırımcılar için hisse ve büyüme odaklı varlık ağırlığı yüksek katılım fonudur.",
       "history": [
-        1.351744,
         1.354282,
         1.354282,
         1.355258,
@@ -733,6 +732,7 @@
         1.409321,
         1.411304,
         1.411304,
+        1.405929,
         1.405929
       ]
     },
@@ -742,7 +742,7 @@
       "category": "Hisse senedi",
       "risk": 6,
       "price": 5.149666,
-      "prevPrice": 5.165645,
+      "prevPrice": 5.149666,
       "returns": {
         "1M": 6.44,
         "3M": -2.03,
@@ -753,7 +753,6 @@
       "holdings": "%88 BIST Sürdürülebilirlik Katılım Endeksi Hisseleri, %12 Kira Sertifikası",
       "desc": "Çevresel, sosyal ve kurumsal yönetim (ESG) kriterlerini karşılayan sürdürülebilirlik endeksi şirketlerine yatırım yapar.",
       "history": [
-        4.996287,
         5.005975,
         5.005975,
         5.04052,
@@ -782,6 +781,7 @@
         5.160706,
         5.165645,
         5.165645,
+        5.149666,
         5.149666
       ]
     },
@@ -791,7 +791,7 @@
       "category": "Katılım",
       "risk": 6,
       "price": 1.952593,
-      "prevPrice": 1.941796,
+      "prevPrice": 1.952593,
       "returns": {
         "1M": 7.53,
         "3M": -3.48,
@@ -802,7 +802,6 @@
       "holdings": "%55 Yerli Yenilenebilir Enerji Hisseleri, %30 Küresel Temiz Enerji ETF, %15 Kira Sertifikası",
       "desc": "Yenilenebilir enerji, elektrik üretimi ve enerji altyapısı alanında faaliyet gösteren şirketlerin paylarına odaklanır.",
       "history": [
-        1.922294,
         1.912458,
         1.912458,
         1.925104,
@@ -831,6 +830,7 @@
         1.938022,
         1.941796,
         1.941796,
+        1.952593,
         1.952593
       ]
     },
@@ -840,7 +840,7 @@
       "category": "Hisse senedi",
       "risk": 6,
       "price": 3.200547,
-      "prevPrice": 3.208453,
+      "prevPrice": 3.200547,
       "returns": {
         "1M": 0.04,
         "3M": -14.62,
@@ -851,7 +851,6 @@
       "holdings": "%90 BIST Teknoloji ve Bilişim Katılım Hisseleri, %10 Kısa Vadeli Kira Sertifikası",
       "desc": "Yazılım, bilişim ve yüksek teknoloji alanında faaliyet gösteren katılım endeksi şirketlerine yoğunlaşan hisse fonudur.",
       "history": [
-        3.157663,
         3.164821,
         3.164821,
         3.216046,
@@ -880,6 +879,7 @@
         3.198844,
         3.208453,
         3.208453,
+        3.200547,
         3.200547
       ]
     },
@@ -889,7 +889,7 @@
       "category": "Katılım",
       "risk": 6,
       "price": 2.657087,
-      "prevPrice": 2.690018,
+      "prevPrice": 2.657087,
       "returns": {
         "1M": 14.9,
         "3M": -4.45,
@@ -900,7 +900,6 @@
       "holdings": "%70 Yabancı Teknoloji ve Yarı İletken Katılım ETF, %20 Yerli Teknoloji Fonları, %10 Nakit",
       "desc": "Yerli ve yabancı teknoloji odaklı borsa yatırım fonları ile yatırım fonlarını bir araya getiren fon sepetidir.",
       "history": [
-        2.506689,
         2.505188,
         2.505188,
         2.51818,
@@ -929,6 +928,7 @@
         2.683904,
         2.690018,
         2.690018,
+        2.657087,
         2.657087
       ]
     },
@@ -938,7 +938,7 @@
       "category": "Kıymetli maden",
       "risk": 6,
       "price": 25.202992,
-      "prevPrice": 25.41078,
+      "prevPrice": 25.202992,
       "returns": {
         "1M": 1.05,
         "3M": -7.63,
@@ -949,7 +949,6 @@
       "holdings": "%84 Fiziki Altın ve Altına Dayalı Kira Sertifikaları, %16 TL Kira Sertifikası",
       "desc": "Fon toplam değerinin en az %80'i altın ve altına dayalı kira sertifikalarından oluşur; ons altın ve kur hareketlerini yansıtır.",
       "history": [
-        25.957791,
         26.052686,
         26.052686,
         26.019014,
@@ -978,6 +977,7 @@
         25.437841,
         25.41078,
         25.41078,
+        25.202992,
         25.202992
       ]
     },
@@ -987,7 +987,7 @@
       "category": "Kıymetli maden",
       "risk": 6,
       "price": 9.639936,
-      "prevPrice": 9.838799,
+      "prevPrice": 9.639936,
       "returns": {
         "1M": 0.3,
         "3M": -17.39,
@@ -998,7 +998,6 @@
       "holdings": "%50 Altın, %30 Gümüş, %10 Platin & Paladyum ETF, %10 Kira Sertifikası",
       "desc": "Altın, gümüş, platin ve paladyum gibi kıymetli madenlere ve bunlara dayalı enstrümanlara çeşitlendirilmiş yatırım yapar.",
       "history": [
-        10.173618,
         10.331553,
         10.331553,
         10.219905,
@@ -1027,6 +1026,7 @@
         9.836742,
         9.838799,
         9.838799,
+        9.639936,
         9.639936
       ]
     },
@@ -1036,7 +1036,7 @@
       "category": "Kıymetli maden",
       "risk": 7,
       "price": 2.035871,
-      "prevPrice": 2.054672,
+      "prevPrice": 2.035871,
       "returns": {
         "1M": 2.83,
         "3M": -28.24,
@@ -1047,7 +1047,6 @@
       "holdings": "%85 Küresel ve Yerli Gümüş Borsa Yatırım Fonları (ETF), %15 Kira Sertifikası",
       "desc": "Gümüş emtiasına dayalı yerli ve yabancı borsa yatırım fonlarından oluşan yüksek oynaklıklı kıymetli maden fonudur.",
       "history": [
-        2.208524,
         2.22043,
         2.22043,
         2.217294,
@@ -1076,6 +1075,7 @@
         2.053258,
         2.054672,
         2.054672,
+        2.035871,
         2.035871
       ]
     }
