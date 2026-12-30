@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "30.12.2026 (Sabah)",
+  "lastUpdated": "30.12.2026 (Akşam)",
   "funds": [
     {
       "code": "KLU",
       "name": "Kuveyt Türk Portföy Para Piyasası Katılım (TL) Fonu",
       "category": "Para piyasası",
       "risk": 1,
-      "price": 5.481788,
+      "price": 5.487195,
       "prevPrice": 5.481788,
       "returns": {
-        "1M": 3.14,
+        "1M": 2.95,
         "3M": 9.04,
         "1Y": 43.71
       },
@@ -18,7 +18,6 @@
       "holdings": "%65 Kısa Vadeli Kira Sertifikası, %30 Katılma Hesabı, %5 Vaad Sözleşmeleri",
       "desc": "Portföyünün tamamı vadesine en fazla 184 gün kalmış likit kira sertifikaları ve katılma hesaplarından oluşur; düşük riskle düzenli günlük getiri hedefler.",
       "history": [
-        5.376218,
         5.376218,
         5.381286,
         5.386516,
@@ -47,7 +46,8 @@
         5.476329,
         5.476329,
         5.481788,
-        5.481788
+        5.481788,
+        5.487195
       ]
     },
     {
@@ -55,19 +55,18 @@
       "name": "Kuveyt Türk Portföy Kısa Vadeli Kira Sertifikaları Katılım (TL) Fonu",
       "category": "Kira sertifikası",
       "risk": 1,
-      "price": 8.689592,
+      "price": 8.697513,
       "prevPrice": 8.689592,
       "returns": {
-        "1M": 3.04,
-        "3M": 8.88,
-        "1Y": 41.53
+        "1M": 2.85,
+        "3M": 8.87,
+        "1Y": 41.52
       },
       "fee": "%1,25",
       "tax": "%10 Stopaj",
       "holdings": "%82 Kamu ve Özel Sektör Kısa Vadeli Kira Sertifikası, %18 Katılma Hesabı",
       "desc": "Ağırlıklı olarak kısa vadeli kamu ve özel sektör kira sertifikalarına yatırım yaparak düşük oynaklıkla istikrarlı getiri amaçlar.",
       "history": [
-        8.528039,
         8.528039,
         8.535716,
         8.543731,
@@ -96,7 +95,8 @@
         8.68135,
         8.68135,
         8.689592,
-        8.689592
+        8.689592,
+        8.697513
       ]
     },
     {
@@ -104,19 +104,18 @@
       "name": "Kuveyt Türk Portföy Birinci Özel Sektör Kira Sertifikaları Katılım Fonu",
       "category": "Kira sertifikası",
       "risk": 2,
-      "price": 2.128172,
+      "price": 2.133416,
       "prevPrice": 2.128172,
       "returns": {
-        "1M": 0.28,
-        "3M": -7.62,
-        "1Y": -8.54
+        "1M": -0.95,
+        "3M": -7.54,
+        "1Y": -7.52
       },
       "fee": "%1,45",
       "tax": "%10 Stopaj",
       "holdings": "%85 Özel Sektör Kira Sertifikaları, %15 Katılma Hesabı",
       "desc": "Reel sektör şirketlerinin ihraç ettiği özel sektör kira sertifikalarına yoğunlaşarak mevduat üstü getiri hedefler.",
       "history": [
-        2.213063,
         2.213063,
         2.208354,
         2.206695,
@@ -145,7 +144,8 @@
         2.149548,
         2.149548,
         2.128172,
-        2.128172
+        2.128172,
+        2.133416
       ]
     },
     {
@@ -153,19 +153,18 @@
       "name": "Kuveyt Türk Portföy Kira Sertifikaları Katılım (TL) Fonu",
       "category": "Kira sertifikası",
       "risk": 2,
-      "price": 8.776151,
+      "price": 8.783799,
       "prevPrice": 8.776151,
       "returns": {
-        "1M": 2.86,
-        "3M": 7.76,
-        "1Y": 32.82
+        "1M": 2.69,
+        "3M": 7.77,
+        "1Y": 32.78
       },
       "fee": "%1,35",
       "tax": "%10 Stopaj",
       "holdings": "%80 Kamu ve Özel Sektör Kira Sertifikaları, %20 Katılma Hesabı",
       "desc": "Orta ve uzun vadeli TL cinsi kamu ve özel sektör kira sertifikalarından oluşan dengeli sabit getirili katılım fonudur.",
       "history": [
-        8.615567,
         8.615567,
         8.622307,
         8.643342,
@@ -194,7 +193,8 @@
         8.768319,
         8.768319,
         8.776151,
-        8.776151
+        8.776151,
+        8.783799
       ]
     },
     {
@@ -202,19 +202,18 @@
       "name": "Kuveyt Türk Portföy Temkinli Katılım Fonu",
       "category": "Katılım",
       "risk": 2,
-      "price": 1.746544,
+      "price": 1.747996,
       "prevPrice": 1.746544,
       "returns": {
-        "1M": 3.0,
-        "3M": 6.77,
-        "1Y": 36.71
+        "1M": 2.74,
+        "3M": 6.85,
+        "1Y": 36.98
       },
       "fee": "%1,50",
       "tax": "%10 Stopaj",
       "holdings": "%70 Kira Sertifikası, %15 Katılım Hissesi, %10 Kıymetli Maden, %5 Katılma Hesabı",
       "desc": "Düşük risk profiline uygun olarak ağırlıklı sabit getirili katılım enstrümanları ve sınırlı oranda ortaklık payı içerir.",
       "history": [
-        1.714211,
         1.714211,
         1.71584,
         1.718678,
@@ -243,7 +242,8 @@
         1.744584,
         1.744584,
         1.746544,
-        1.746544
+        1.746544,
+        1.747996
       ]
     },
     {
@@ -251,19 +251,18 @@
       "name": "Kuveyt Türk Portföy Dinamik Katılım Fonu",
       "category": "Katılım",
       "risk": 3,
-      "price": 1.660303,
+      "price": 1.690285,
       "prevPrice": 1.660303,
       "returns": {
-        "1M": 1.6,
-        "3M": -4.08,
-        "1Y": 34.57
+        "1M": 2.47,
+        "3M": -1.45,
+        "1Y": 38.73
       },
       "fee": "%1,85",
       "tax": "%10 Stopaj",
       "holdings": "%45 Kira Sertifikası, %35 BIST Katılım Hisseleri, %15 Altın/Kıymetli Maden, %5 Nakit",
       "desc": "Piyasa koşullarına göre kira sertifikası, kıymetli maden ve katılım hisseleri arasında aktif varlık dağılımı yapar.",
       "history": [
-        1.635515,
         1.635515,
         1.650662,
         1.646864,
@@ -292,7 +291,8 @@
         1.657538,
         1.657538,
         1.660303,
-        1.660303
+        1.660303,
+        1.690285
       ]
     },
     {
@@ -300,19 +300,18 @@
       "name": "Kuveyt Türk Portföy Dengeli Katılım Fonu",
       "category": "Katılım",
       "risk": 3,
-      "price": 1.790925,
+      "price": 1.813048,
       "prevPrice": 1.790925,
       "returns": {
-        "1M": 4.18,
-        "3M": -0.46,
-        "1Y": 41.7
+        "1M": 4.16,
+        "3M": 1.41,
+        "1Y": 44.01
       },
       "fee": "%1,75",
       "tax": "%10 Stopaj",
       "holdings": "%55 Kira Sertifikası, %25 BIST Katılım Hisseleri, %15 Altın, %5 Katılma Hesabı",
       "desc": "Orta risk seviyesinde dengeli getiri sunmak amacıyla sabit getirili enstrümanlar ile büyüme odaklı varlıkları birleştirir.",
       "history": [
-        1.747671,
         1.747671,
         1.75792,
         1.755573,
@@ -341,7 +340,8 @@
         1.79376,
         1.79376,
         1.790925,
-        1.790925
+        1.790925,
+        1.813048
       ]
     },
     {
@@ -349,19 +349,18 @@
       "name": "Kuveyt Türk Portföy Çoklu Varlık Katılım Fonu",
       "category": "Katılım",
       "risk": 3,
-      "price": 5.222296,
+      "price": 5.2754,
       "prevPrice": 5.222296,
       "returns": {
-        "1M": 2.34,
-        "3M": -1.18,
-        "1Y": 34.15
+        "1M": 2.72,
+        "3M": 0.29,
+        "1Y": 35.92
       },
       "fee": "%1,90",
       "tax": "%10 Stopaj",
       "holdings": "%40 Kira Sertifikası, %30 Yerli/Yabancı Katılım Payları, %20 Altın, %10 Nakit",
       "desc": "Yerli ve yabancı katılım endeksi araçları, altın ve kira sertifikaları arasında çoklu varlık çeşitlendirmesi uygular.",
       "history": [
-        5.143372,
         5.143372,
         5.172271,
         5.165985,
@@ -390,7 +389,8 @@
         5.220577,
         5.220577,
         5.222296,
-        5.222296
+        5.222296,
+        5.2754
       ]
     },
     {
@@ -398,19 +398,18 @@
       "name": "Kuveyt Türk Portföy Agresif Katılım Fonu",
       "category": "Katılım",
       "risk": 4,
-      "price": 1.277636,
+      "price": 1.322475,
       "prevPrice": 1.277636,
       "returns": {
-        "1M": 1.65,
-        "3M": -8.42,
-        "1Y": 7.38
+        "1M": 3.06,
+        "3M": -3.98,
+        "1Y": 12.74
       },
       "fee": "%2,10",
       "tax": "%10 Stopaj",
       "holdings": "%65 BIST Katılım Ortaklık Payları, %20 Kira Sertifikası, %10 Kıymetli Maden, %5 Katılma Hesabı",
       "desc": "Yüksek getiri potansiyeli hedefiyle piyasa fırsatlarına göre ortaklık payı ve büyüme varlıklarının ağırlığını aktif artırır.",
       "history": [
-        1.259143,
         1.259143,
         1.284795,
         1.281452,
@@ -439,7 +438,8 @@
         1.276706,
         1.276706,
         1.277636,
-        1.277636
+        1.277636,
+        1.322475
       ]
     },
     {
@@ -447,19 +447,18 @@
       "name": "Kuveyt Türk Portföy Birinci Katılım Fonu",
       "category": "Katılım",
       "risk": 4,
-      "price": 21.771583,
+      "price": 22.044686,
       "prevPrice": 21.771583,
       "returns": {
-        "1M": 1.98,
-        "3M": -1.57,
-        "1Y": 26.96
+        "1M": 2.49,
+        "3M": 0.22,
+        "1Y": 29.43
       },
       "fee": "%1,80",
       "tax": "%10 Stopaj",
       "holdings": "%50 Kira Sertifikası, %35 Katılım Hissesi, %10 Altın, %5 Katılma Hesabı",
       "desc": "Katılım finans ilkelerine uygun farklı vade ve varlık sınıflarını tek sepette yöneten karma katılım fonudur.",
       "history": [
-        21.43486,
         21.43486,
         21.561739,
         21.542319,
@@ -488,7 +487,8 @@
         21.74987,
         21.74987,
         21.771583,
-        21.771583
+        21.771583,
+        22.044686
       ]
     },
     {
@@ -496,11 +496,11 @@
       "name": "Kuveyt Türk Portföy Üçüncü Katılım Fonu",
       "category": "Katılım",
       "risk": 5,
-      "price": 0.987908,
+      "price": 1.018944,
       "prevPrice": 0.987908,
       "returns": {
-        "1M": 5.77,
-        "3M": -12.86,
+        "1M": 5.3,
+        "3M": -9.31,
         "1Y": 0.0
       },
       "fee": "%2,00",
@@ -508,7 +508,6 @@
       "holdings": "%55 BIST Katılım Hisseleri, %25 Yabancı Katılım ETF, %15 Kira Sertifikası, %5 Nakit",
       "desc": "Orta-yüksek risk profiliyle büyüme odaklı katılım varlıklarına ve dönemsel tematik fırsatlara yatırım yapar.",
       "history": [
-        0.959018,
         0.959018,
         0.969881,
         0.96538,
@@ -537,7 +536,8 @@
         0.993921,
         0.993921,
         0.987908,
-        0.987908
+        0.987908,
+        1.018944
       ]
     },
     {
@@ -545,19 +545,18 @@
       "name": "Kuveyt Türk Portföy Katılım Hisse Senedi Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 17.813574,
+      "price": 18.580588,
       "prevPrice": 17.813574,
       "returns": {
-        "1M": 0.58,
-        "3M": -12.25,
-        "1Y": 19.48
+        "1M": 2.82,
+        "3M": -6.63,
+        "1Y": 26.72
       },
       "fee": "%2,20",
       "tax": "%0 Stopaj (Hisse Yoğun)",
       "holdings": "%92 BIST Katılım Endeksi Ortaklık Payları, %8 Katılma Hesabı / Kira Sertifikası",
       "desc": "Fon toplam değerinin en az %80'i BIST Katılım endekslerinde işlem gören ortaklık paylarından oluşan hisse yoğun fondur.",
       "history": [
-        17.615771,
         17.615771,
         17.916782,
         17.862778,
@@ -586,7 +585,8 @@
         17.830329,
         17.830329,
         17.813574,
-        17.813574
+        17.813574,
+        18.580588
       ]
     },
     {
@@ -594,19 +594,18 @@
       "name": "Kuveyt Türk Portföy Kar Payı Ödeyen Katılım Hisse Senedi Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 1.362876,
+      "price": 1.407396,
       "prevPrice": 1.362876,
       "returns": {
-        "1M": 1.32,
-        "3M": -14.08,
-        "1Y": 13.19
+        "1M": 2.57,
+        "3M": -9.75,
+        "1Y": 17.98
       },
       "fee": "%2,15",
       "tax": "%0 Stopaj (Hisse Yoğun)",
       "holdings": "%90 Temettü Verimi Yüksek BIST Katılım Hisseleri, %10 Kısa Vadeli Kira Sertifikası",
       "desc": "Düzenli temettü (kâr payı) dağıtma geçmişine ve güçlü nakit akışına sahip katılım endeksi şirketlerine yatırım yapar.",
       "history": [
-        1.331902,
         1.331902,
         1.355238,
         1.346399,
@@ -635,7 +634,8 @@
         1.370958,
         1.370958,
         1.362876,
-        1.362876
+        1.362876,
+        1.407396
       ]
     },
     {
@@ -643,10 +643,10 @@
       "name": "Kuveyt Türk Portföy Elektrifikasyon Katılım Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 1.001598,
+      "price": 1.015744,
       "prevPrice": 1.001598,
       "returns": {
-        "1M": 8.67,
+        "1M": 6.72,
         "3M": 0.0,
         "1Y": 0.0
       },
@@ -655,7 +655,6 @@
       "holdings": "%50 Yabancı Elektrikli Araç & Batarya Hisseleri, %35 BIST Teknoloji/Enerji Payları, %15 Kira Sertifikası",
       "desc": "Elektrikli araçlar, batarya teknolojileri ve enerji dönüşümü ekosistemindeki yerli ve küresel şirketlere odaklanır.",
       "history": [
-        0.96863,
         0.96863,
         0.973312,
         0.962522,
@@ -684,7 +683,8 @@
         1.004924,
         1.004924,
         1.001598,
-        1.001598
+        1.001598,
+        1.015744
       ]
     },
     {
@@ -692,19 +692,18 @@
       "name": "Kuveyt Türk Portföy İkinci Katılım Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 1.405929,
+      "price": 1.431666,
       "prevPrice": 1.405929,
       "returns": {
-        "1M": 9.9,
-        "3M": -3.44,
-        "1Y": 27.21
+        "1M": 7.61,
+        "3M": -1.82,
+        "1Y": 30.05
       },
       "fee": "%2,05",
       "tax": "%10 Stopaj",
       "holdings": "%68 BIST Katılım Payları, %22 Kira Sertifikası, %10 Kıymetli Maden",
       "desc": "Yüksek risk toleransına sahip yatırımcılar için hisse ve büyüme odaklı varlık ağırlığı yüksek katılım fonudur.",
       "history": [
-        1.354282,
         1.354282,
         1.355258,
         1.344969,
@@ -733,7 +732,8 @@
         1.411304,
         1.411304,
         1.405929,
-        1.405929
+        1.405929,
+        1.431666
       ]
     },
     {
@@ -741,19 +741,18 @@
       "name": "Kuveyt Türk Portföy Sürdürülebilirlik Katılım Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 5.149666,
+      "price": 5.232593,
       "prevPrice": 5.149666,
       "returns": {
-        "1M": 6.44,
-        "3M": -2.03,
-        "1Y": 28.4
+        "1M": 4.97,
+        "3M": 0.16,
+        "1Y": 31.07
       },
       "fee": "%2,15",
       "tax": "%0 Stopaj (Hisse Yoğun)",
       "holdings": "%88 BIST Sürdürülebilirlik Katılım Endeksi Hisseleri, %12 Kira Sertifikası",
       "desc": "Çevresel, sosyal ve kurumsal yönetim (ESG) kriterlerini karşılayan sürdürülebilirlik endeksi şirketlerine yatırım yapar.",
       "history": [
-        5.005975,
         5.005975,
         5.04052,
         4.988677,
@@ -782,7 +781,8 @@
         5.165645,
         5.165645,
         5.149666,
-        5.149666
+        5.149666,
+        5.232593
       ]
     },
     {
@@ -790,19 +790,18 @@
       "name": "Kuveyt Türk Portföy Enerji Katılım Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 1.952593,
+      "price": 1.970712,
       "prevPrice": 1.952593,
       "returns": {
-        "1M": 7.53,
-        "3M": -3.48,
-        "1Y": 40.69
+        "1M": 4.24,
+        "3M": -1.67,
+        "1Y": 41.98
       },
       "fee": "%2,20",
       "tax": "%10 Stopaj",
       "holdings": "%55 Yerli Yenilenebilir Enerji Hisseleri, %30 Küresel Temiz Enerji ETF, %15 Kira Sertifikası",
       "desc": "Yenilenebilir enerji, elektrik üretimi ve enerji altyapısı alanında faaliyet gösteren şirketlerin paylarına odaklanır.",
       "history": [
-        1.912458,
         1.912458,
         1.925104,
         1.892888,
@@ -831,7 +830,8 @@
         1.941796,
         1.941796,
         1.952593,
-        1.952593
+        1.952593,
+        1.970712
       ]
     },
     {
@@ -839,19 +839,18 @@
       "name": "Kuveyt Türk Portföy Teknoloji Katılım Fonu",
       "category": "Hisse senedi",
       "risk": 6,
-      "price": 3.200547,
+      "price": 3.383287,
       "prevPrice": 3.200547,
       "returns": {
-        "1M": 0.04,
-        "3M": -14.62,
-        "1Y": 13.37
+        "1M": 3.71,
+        "3M": -7.88,
+        "1Y": 18.98
       },
       "fee": "%2,20",
       "tax": "%0 Stopaj (Hisse Yoğun)",
       "holdings": "%90 BIST Teknoloji ve Bilişim Katılım Hisseleri, %10 Kısa Vadeli Kira Sertifikası",
       "desc": "Yazılım, bilişim ve yüksek teknoloji alanında faaliyet gösteren katılım endeksi şirketlerine yoğunlaşan hisse fonudur.",
       "history": [
-        3.164821,
         3.164821,
         3.216046,
         3.211456,
@@ -880,7 +879,8 @@
         3.208453,
         3.208453,
         3.200547,
-        3.200547
+        3.200547,
+        3.383287
       ]
     },
     {
@@ -888,19 +888,18 @@
       "name": "Kuveyt Türk Portföy Teknoloji Katılım Fon Sepeti Fonu",
       "category": "Katılım",
       "risk": 6,
-      "price": 2.657087,
+      "price": 2.714444,
       "prevPrice": 2.657087,
       "returns": {
-        "1M": 14.9,
-        "3M": -4.45,
-        "1Y": 52.3
+        "1M": 11.67,
+        "3M": -2.73,
+        "1Y": 55.53
       },
       "fee": "%2,30",
       "tax": "%10 Stopaj",
       "holdings": "%70 Yabancı Teknoloji ve Yarı İletken Katılım ETF, %20 Yerli Teknoloji Fonları, %10 Nakit",
       "desc": "Yerli ve yabancı teknoloji odaklı borsa yatırım fonları ile yatırım fonlarını bir araya getiren fon sepetidir.",
       "history": [
-        2.505188,
         2.505188,
         2.51818,
         2.50277,
@@ -929,7 +928,8 @@
         2.690018,
         2.690018,
         2.657087,
-        2.657087
+        2.657087,
+        2.714444
       ]
     },
     {
@@ -937,19 +937,18 @@
       "name": "Kuveyt Türk Portföy Altın Katılım Fonu",
       "category": "Kıymetli maden",
       "risk": 6,
-      "price": 25.202992,
+      "price": 25.28961,
       "prevPrice": 25.202992,
       "returns": {
-        "1M": 1.05,
-        "3M": -7.63,
-        "1Y": -3.67
+        "1M": -0.37,
+        "3M": -7.13,
+        "1Y": -2.65
       },
       "fee": "%1,40",
       "tax": "%10 Stopaj",
       "holdings": "%84 Fiziki Altın ve Altına Dayalı Kira Sertifikaları, %16 TL Kira Sertifikası",
       "desc": "Fon toplam değerinin en az %80'i altın ve altına dayalı kira sertifikalarından oluşur; ons altın ve kur hareketlerini yansıtır.",
       "history": [
-        26.052686,
         26.052686,
         26.019014,
         26.005951,
@@ -978,7 +977,8 @@
         25.41078,
         25.41078,
         25.202992,
-        25.202992
+        25.202992,
+        25.28961
       ]
     },
     {
@@ -986,19 +986,18 @@
       "name": "Kuveyt Türk Portföy Kıymetli Madenler Katılım Fonu",
       "category": "Kıymetli maden",
       "risk": 6,
-      "price": 9.639936,
+      "price": 9.817629,
       "prevPrice": 9.639936,
       "returns": {
-        "1M": 0.3,
-        "3M": -17.39,
-        "1Y": -17.35
+        "1M": -2.05,
+        "3M": -15.94,
+        "1Y": -13.66
       },
       "fee": "%1,65",
       "tax": "%10 Stopaj",
       "holdings": "%50 Altın, %30 Gümüş, %10 Platin & Paladyum ETF, %10 Kira Sertifikası",
       "desc": "Altın, gümüş, platin ve paladyum gibi kıymetli madenlere ve bunlara dayalı enstrümanlara çeşitlendirilmiş yatırım yapar.",
       "history": [
-        10.331553,
         10.331553,
         10.219905,
         10.220699,
@@ -1027,7 +1026,8 @@
         9.838799,
         9.838799,
         9.639936,
-        9.639936
+        9.639936,
+        9.817629
       ]
     },
     {
@@ -1035,19 +1035,18 @@
       "name": "Kuveyt Türk Portföy Gümüş Katılım Fon Sepeti Fonu",
       "category": "Kıymetli maden",
       "risk": 7,
-      "price": 2.035871,
+      "price": 2.0745,
       "prevPrice": 2.035871,
       "returns": {
-        "1M": 2.83,
-        "3M": -28.24,
-        "1Y": -31.36
+        "1M": -2.63,
+        "3M": -26.62,
+        "1Y": -29.59
       },
       "fee": "%1,85",
       "tax": "%10 Stopaj",
       "holdings": "%85 Küresel ve Yerli Gümüş Borsa Yatırım Fonları (ETF), %15 Kira Sertifikası",
       "desc": "Gümüş emtiasına dayalı yerli ve yabancı borsa yatırım fonlarından oluşan yüksek oynaklıklı kıymetli maden fonudur.",
       "history": [
-        2.22043,
         2.22043,
         2.217294,
         2.188182,
@@ -1076,7 +1075,8 @@
         2.054672,
         2.054672,
         2.035871,
-        2.035871
+        2.035871,
+        2.0745
       ]
     }
   ]
